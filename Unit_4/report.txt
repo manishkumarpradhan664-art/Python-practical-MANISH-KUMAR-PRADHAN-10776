@@ -1,0 +1,15 @@
+SERVER LOG ANALYSIS REPORT
+==============================
+Total lines: 25
+Total words: 200
+Total characters: 1676
+Severity counts:
+  INFO: 8
+  WARNING: 9
+  ERROR: 8
+Top 5 frequent words:
+  server: 25
+  request: 25
+  processed: 25
+  successfully: 25
+  warning: 9
